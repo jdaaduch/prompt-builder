@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prompt Builder"
+  short_description: "Write and fix prompts for any AI tool"
+  default_prompt: "Use $prompt-builder to turn my rough idea into a prompt I can paste."
